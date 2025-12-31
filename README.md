@@ -62,7 +62,7 @@ It's recommended that this report is run once a month, so you have a monthly rep
 <br>
 Here's some screenshots of the report, with some details omitted for security purposes:<br>
 <br>
-![Azure Advisor Categories](Images\Advisor-Categories.jpg)
+![Azure Advisor Categories](Images/Advisor-Categories.jpg)
 <br>
 *Figure 1: High-Level Azure Advisor Recommendations by Categories*<br>
 <br>
