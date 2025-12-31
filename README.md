@@ -2,7 +2,7 @@
 <br>
 <b>PROJECT NAME:&emsp;&emsp;&emsp;&emsp;&nbsp;Azure Advisor Reporting<br>
 CREATED BY:&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;THEANGRYTECH-GIT<br>
-REPO:&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[([link to repo](https://github.com/theangrytech-git/Azure-Advisor-Report))]<br><br>
+REPO:&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[([Azure Advisor Reporting](https://github.com/theangrytech-git/Azure-Advisor-Report))]<br><br>
 DESCRIPTION:</b>&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;This PowerShell script connects to<br>
 Azure using a service principal, retrieves Azure Advisor recommendations for a <br>
 subscription, and categorizes them by impact and recommendation type. It generates a<br>
@@ -18,6 +18,7 @@ You will need to change Lines 23-32 to match your Sendgrid API, Email Addresses,
 <b>Advisor_Azure_Runbook </b> - Can be added as an Azure Runbook, to run on a schedule within a<br>
 Azure Automation Account.<br>
 You will need to create the Automation Variables from Lines 23-32 and provide your Sendgrid API, Email addresses, and Subcription details<br>
+*******************************************************************************<br>
 <br>
 <b>NOTES:</b><br>
 This will require the following to run:<br><br>
@@ -54,3 +55,25 @@ The report will then provide an itemised list for findings in each category for:
 <br>
 This provides a one-stop report of any recommendations from Azure.<br><br>
 It's recommended that this report is run once a month, so you have a monthly report for any Clients/Projects that require it.<br>
+<br>
+*******************************************************************************<br>
+<b>Screenshots</b><br>
+*******************************************************************************<br>
+<br>
+Here's some screenshots of the report, with some details omitted for security purposes:<br>
+<br>
+![Azure Advisor Categories](Images\Advisor-Categories.jpg)
+<br>
+*Figure 1: High-Level Azure Advisor Recommendations by Categories*<br>
+<br>
+![Azure Advisor Categories](Images/Security.jpg)
+<br>
+*Figure 2: Security Recommendations running in a test subscription*<br>
+<br>
+![Azure Advisor Categories](Images/Reliability.jpg)
+<br>
+*Figure 3: Reliability Recommendations running in a test subscription*<br>
+<br>
+![Azure Advisor Categories](Images/OpExc.jpg)
+<br>
+*Figure 4: Operational Excellence Recommendations running in a test subscription*<br>
